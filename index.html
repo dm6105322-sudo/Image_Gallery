@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pro Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+             <span>Image Gallery</span>
+        </div>
+
+        <div class="header-actions">
+
+            <button id="themeBtn" title="Toggle Dark Mode">
+                🌙
+            </button>
+
+            <button id="uploadBtn">
+                📤 Upload
+            </button>
+
+            <input type="file" id="imageUpload" accept="image/*" hidden>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <h1>Image Gallery</h1>
+
+        <p>
+            Discover, filter, upload and manage your favorite images.
+        </p>
+
+    </section>
+
+
+    <!-- ================= CONTROLS ================= -->
+
+    <section class="controls">
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search images..."
+            >
+
+        </div>
+
+
+        <!-- Categories -->
+
+        <div class="categories">
+
+            <button class="category-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="category-btn" data-category="nature">
+                🌄 Nature
+            </button>
+
+            <button class="category-btn" data-category="city">
+                🏙️ City
+            </button>
+
+            <button class="category-btn" data-category="animals">
+                🐶 Animals
+            </button>
+
+            <button class="category-btn" data-category="travel">
+                ✈️ Travel
+            </button>
+
+        </div>
+
+
+        <!-- View Controls -->
+
+        <div class="view-controls">
+
+            <button id="gridViewBtn">
+                ▦ Grid
+            </button>
+
+            <button id="listViewBtn">
+                ☰ List
+            </button>
+
+            <button id="masonryViewBtn">
+                🧱 Masonry
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+
+    <main id="gallery" class="gallery">
+
+        <!-- Image 1 -->
+
+        <article
+            class="gallery-item"
+            data-category="nature"
+            data-title="Beautiful Mountain"
+            data-description="Beautiful mountain landscape"
+        >
+
+            <div class="image-container">
+
+                <img
+                    src="https://picsum.photos/id/1015/800/600"
+                    alt="Beautiful Mountain"
+                >
+
+                <button class="favorite-btn">
+                    ♡
+                </button>
+
+                <div class="image-overlay">
+
+                    <h3>Beautiful Mountain</h3>
+
+                    <p>Nature Photography</p>
+
+                    <button class="view-btn">
+                        👁️ View
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Image 2 -->
+
+        <article
+            class="gallery-item"
+            data-category="city"
+            data-title="Modern City"
+            data-description="Beautiful modern city"
+        >
+
+            <div class="image-container">
+
+                <img
+                    src="https://picsum.photos/id/1011/800/600"
+                    alt="Modern City"
+                >
+
+                <button class="favorite-btn">
+                    ♡
+                </button>
+
+                <div class="image-overlay">
+
+                    <h3>Modern City</h3>
+
+                    <p>City Photography</p>
+
+                    <button class="view-btn">
+                        👁️ View
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Image 3 -->
+
+        <article
+            class="gallery-item"
+            data-category="animals"
+            data-title="Cute Dog"
+            data-description="Cute dog photography"
+        >
+
+            <div class="image-container">
+
+                <img
+                    src="https://picsum.photos/id/1025/800/600"
+                    alt="Cute Dog"
+                >
+
+                <button class="favorite-btn">
+                    ♡
+                </button>
+
+                <div class="image-overlay">
+
+                    <h3>Cute Dog</h3>
+
+                    <p>Animal Photography</p>
+
+                    <button class="view-btn">
+                        👁️ View
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Image 4 -->
+
+        <article
+            class="gallery-item"
+            data-category="nature"
+            data-title="Forest Road"
+            data-description="Beautiful road through forest"
+        >
+
+            <div class="image-container">
+
+                <img
+                    src="https://picsum.photos/id/1039/800/600"
+                    alt="Forest Road"
+                >
+
+                <button class="favorite-btn">
+                    ♡
+                </button>
+
+                <div class="image-overlay">
+
+                    <h3>Forest Road</h3>
+
+                    <p>Nature Photography</p>
+
+                    <button class="view-btn">
+                        👁️ View
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Image 5 -->
+
+        <article
+            class="gallery-item"
+            data-category="travel"
+            data-title="Travel Destination"
+            data-description="Beautiful travel destination"
+        >
+
+            <div class="image-container">
+
+                <img
+                    src="https://picsum.photos/id/1043/800/600"
+                    alt="Travel Destination"
+                >
+
+                <button class="favorite-btn">
+                    ♡
+                </button>
+
+                <div class="image-overlay">
+
+                    <h3>Travel Destination</h3>
+
+                    <p>Travel Photography</p>
+
+                    <button class="view-btn">
+                        👁️ View
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Image 6 -->
+
+        <article
+            class="gallery-item"
+            data-category="animals"
+            data-title="Wild Animal"
+            data-description="Beautiful animal photography"
+        >
+
+            <div class="image-container">
+
+                <img
+                    src="https://picsum.photos/id/237/800/600"
+                    alt="Wild Animal"
+                >
+
+                <button class="favorite-btn">
+                    ♡
+                </button>
+
+                <div class="image-overlay">
+
+                    <h3>Wild Animal</h3>
+
+                    <p>Animal Photography</p>
+
+                    <button class="view-btn">
+                        👁️ View
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- ================= NO RESULT ================= -->
+
+    <div id="noResults" class="no-results">
+
+        😔 No images found
+
+    </div>
+
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div id="lightbox" class="lightbox">
+
+        <button id="closeBtn" class="close-btn">
+            ✕
+        </button>
+
+
+        <!-- Previous -->
+
+        <button id="prevBtn" class="navigation prev">
+            ❮
+        </button>
+
+
+        <!-- Image Area -->
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightboxImage"
+                src=""
+                alt=""
+            >
+
+            <div class="image-info">
+
+                <h2 id="lightboxTitle">
+                    Image Title
+                </h2>
+
+                <p id="lightboxDescription">
+                    Image Description
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Next -->
+
+        <button id="nextBtn" class="navigation next">
+            ❯
+        </button>
+
+
+        <!-- Tools -->
+
+        <div class="lightbox-tools">
+
+            <button id="zoomInBtn">
+                🔍+
+            </button>
+
+            <button id="zoomOutBtn">
+                🔍−
+            </button>
+
+            <button id="resetZoomBtn">
+                🔄
+            </button>
+
+            <button id="slideshowBtn">
+                ▶️ Slideshow
+            </button>
+
+            <button id="fullscreenBtn">
+                ⛶ Fullscreen
+            </button>
+
+            <button id="downloadBtn">
+                ⬇️ Download
+            </button>
+
+            <button id="shareBtn">
+                📤 Share
+            </button>
+
+        </div>
+
+
+        <!-- Image Filters -->
+
+        <div class="filter-tools">
+
+            <button data-filter="none">
+                Normal
+            </button>
+
+            <button data-filter="grayscale">
+                Grayscale
+            </button>
+
+            <button data-filter="sepia">
+                Sepia
+            </button>
+
+            <button data-filter="blur">
+                Blur
+            </button>
+
+            <button data-filter="brightness">
+                Brightness
+            </button>
+
+            <button data-filter="contrast">
+                Contrast
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
